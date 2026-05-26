@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Как помочь — ЭкоЗабота</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- НАВИГАЦИЯ (та же) -->
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <i class="fas fa-leaf me-2"></i>ЭкоЗабота
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+                <li class="nav-item"><a class="nav-link active" href="how-to-help.html">Как помочь</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- ЗАГОЛОВОК СТРАНИЦЫ -->
+<section class="hero-small bg-dark text-white text-center py-5">
+    <div class="container py-5">
+        <h1 class="display-5 fw-bold">Как помочь природе</h1>
+        <p class="lead">Простые шаги, которые может сделать каждый</p>
+    </div>
+</section>
+
+<!-- 7 СПОСОБОВ ПОМОЩИ (карточки) -->
+<section class="container my-5">
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card h-100 help-card text-center p-3">
+                <i class="fas fa-trash-alt fa-3x text-success mt-3"></i>
+                <div class="card-body">
+                    <h5 class="card-title">Раздельный сбор отходов</h5>
+                    <p class="card-text">Сортируйте пластик, стекло, бумагу и металл. Сдавайте батарейки и лампочки в специальные пункты.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100 help-card text-center p-3">
+                <i class="fas fa-shopping-bag fa-3x text-success mt-3"></i>
+                <div class="card-body">
+                    <h5 class="card-title">Отказ от пакетов</h5>
+                    <p class="card-text">Используйте эко-сумки и многоразовые бутылки для воды. Один человек спасает до 500 пакетов в год.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100 help-card text-center p-3">
+                <i class="fas fa-leaf fa-3x text-success mt-3"></i>
+                <div class="card-body">
+                    <h5 class="card-title">Экономия ресурсов</h5>
+                    <p class="card-text">Выключайте воду при чистке зубов, не оставляйте свет и технику в режиме ожидания.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100 help-card text-center p-3">
+                <i class="fas fa-bicycle fa-3x text-success mt-3"></i>
+                <div class="card-body">
+                    <h5 class="card-title">Эко-транспорт</h5>
+                    <p class="card-text">Ходите пешком, пользуйтесь велосипедом или общественным транспортом — снижайте выбросы CO₂.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100 help-card text-center p-3">
+                <i class="fas fa-tree fa-3x text-success mt-3"></i>
+                <div class="card-body">
+                    <h5 class="card-title">Посади дерево</h5>
+                    <p class="card-text">Участвуйте в субботниках и акциях по озеленению. 1 дерево поглощает до 22 кг CO₂ в год.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100 help-card text-center p-3">
+                <i class="fas fa-hand-holding-heart fa-3x text-success mt-3"></i>
+                <div class="card-body">
+                    <h5 class="card-title">Станьте волонтёром</h5>
+                    <p class="card-text">Присоединяйтесь к нашим уборкам, эко-урокам и просветительским проектам.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ИНТЕРАКТИВ: КАЛЬКУЛЯТОР ЭКО-ВКЛАДА -->
+<section class="bg-light py-5">
+    <div class="container text-center">
+        <h3 class="mb-3">Рассчитайте свой вклад</h3>
+        <p class="mb-4">Узнайте, сколько ресурсов вы можете сэкономить за год</p>
+        <div class="row justify-content-center">
+            <div class="col-md-6 col-lg-4">
+                <div class="card p-4 shadow-sm">
+                    <label class="form-label">Сколько раз в неделю вы используете свою сумку вместо пакета?</label>
+                    <input type="number" id="ecoCount" class="form-control mb-3" value="5" min="0">
+                    <button id="calcBtn" class="btn btn-success w-100">Посчитать</button>
+                    <div id="ecoResult" class="mt-3 fw-bold text-success"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ФОРМА ЗАПИСИ В ВОЛОНТЁРЫ -->
+<section class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="card shadow">
+                <div class="card-body p-4">
+                    <h3 class="text-center mb-4">Хочу стать волонтёром 🌱</h3>
+                    <form id="volunteerForm">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Имя</label>
+                                <input type="text" class="form-control" id="volName" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Email</label>
+                                <input type="email" class="form-control" id="volEmail" required>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Город</label>
+                            <input type="text" class="form-control" id="volCity">
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="agreeCheck">
+                            <label class="form-check-label">Согласен на обработку данных</label>
+                        </div>
+                        <button type="submit" class="btn btn-success w-100">Отправить заявку</button>
+                        <div id="formMessage" class="mt-3 text-center"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ПОДВАЛ -->
+<footer class="footer-bg text-white pt-5 pb-3">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <h5><i class="fas fa-leaf me-2"></i>ЭкоЗабота</h5>
+                <p>Вместе мы сделаем планету чище. Присоединяйтесь к нашему движению.</p>
+            </div>
+            <div class="col-md-4 mb-4">
+                <h5>Контакты</h5>
+                <p><i class="fas fa-map-marker-alt me-2"></i> Москва, Зелёный пр-т, 12</p>
+                <p><i class="fas fa-phone me-2"></i> +7 (800) 555-35-35</p>
+                <p><i class="fas fa-envelope me-2"></i> info@ecozabota.ru</p>
+            </div>
+            <div class="col-md-4 mb-4">
+                <h5>Мы в соцсетях</h5>
+                <div class="social-links">
+                    <a href="#" class="me-3"><i class="fab fa-vk fa-2x"></i></a>
+                    <a href="#" class="me-3"><i class="fab fa-telegram fa-2x"></i></a>
+                    <a href="#"><i class="fab fa-youtube fa-2x"></i></a>
+                </div>
+            </div>
+        </div>
+        <hr class="opacity-25">
+        <div class="text-center small">© 2025 ЭкоЗабота. Все права защищены.</div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    // Калькулятор эко-вклада
+    const btn = document.getElementById('calcBtn');
+    const resultDiv = document.getElementById('ecoResult');
+    btn.addEventListener('click', () => {
+        let count = parseInt(document.getElementById('ecoCount').value) || 0;
+        let savedPerYear = count * 52; // пакетов в год
+        resultDiv.innerHTML = `Вы экономите ≈ ${savedPerYear} пластиковых пакетов в год! 🌍`;
+    });
+
+    // Обработка формы волонтёров
+    const form = document.getElementById('volunteerForm');
+    const msgDiv = document.getElementById('formMessage');
+    form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('volName').value;
+        const email = document.getElementById('volEmail').value;
+        const agree = document.getElementById('agreeCheck').checked;
+        if (!name || !email || !agree) {
+            msgDiv.innerHTML = '<span class="text-danger">Пожалуйста, заполните все поля и согласитесь с обработкой данных</span>';
+            return;
+        }
+        msgDiv.innerHTML = '<span class="text-success">Спасибо! Мы свяжемся с вами в ближайшее время 💚</span>';
+        form.reset();
+    });
+</script>
+</body>
+</html>
